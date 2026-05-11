@@ -1,7 +1,6 @@
 # node files
-dist
 node_modules
-
+package-lock.json
 # iOS files
 Pods
 Podfile.lock
@@ -68,3 +67,4 @@ captures
 
 # External native build folder generated in Android Studio 2.2 and later
 .externalNativeBuild
+package-lock.json

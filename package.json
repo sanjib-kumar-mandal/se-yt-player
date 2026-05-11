@@ -39,10 +39,10 @@
     "eslint": "eslint . --ext ts",
     "prettier": "prettier \"**/*.{css,html,ts,js,java}\" --plugin=prettier-plugin-java",
     "swiftlint": "node-swiftlint",
-    "docgen": "docgen --api YoutubePlayerPlugin --output-readme README.md --output-json dist/docs.json",
-    "build": "npm run clean && npm run docgen && tsc && rollup -c rollup.config.mjs",
-    "clean": "rimraf ./dist",
-    "watch": "tsc --watch",
+    "docgen": "node ./node_modules/@capacitor/docgen/bin/docgen --api YoutubePlayerPlugin --output-json dist/docs.json",
+    "build": "npm run clean && npm run docgen && node ./node_modules/typescript/bin/tsc && node ./node_modules/rollup/dist/bin/rollup -c rollup.config.mjs",
+    "clean": "node ./node_modules/rimraf/dist/esm/bin.mjs ./dist",
+    "watch": "node ./node_modules/typescript/bin/tsc --watch",
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
